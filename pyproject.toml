@@ -103,6 +103,7 @@ ruff = "^0.15.8"
 twine = "^6.1.0"
 pygments = ">=2.20.0"   # Explicit pin to avoid CVE-2026-4539
 setuptools = ">=84.1.0" # Explicit pin to address GHSA-xmj3-9gf7-h52w (transitive via pbr)
+soupsieve = ">=4.0.0"   # Explicit pin to address GHSA-mmhr-3c5m-f64f and related advisories (transitive via beautifulsoup4)
 
 [tool.ruff]
 target-version = "py312"

@@ -28,6 +28,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   low-severity Dependabot alert [#40](https://github.com/jeffshurtliff/pydplus/security/dependabot/40)
   (GHSA-xmj3-9gf7-h52w), a Windows path escape during legacy wheel installation. `setuptools` is pulled in
   transitively by `pbr` (via `bandit`) and is not a runtime dependency.
+- Added an explicit `soupsieve>=4.0.0` floor to the development dependency group and `docs/requirements.txt`
+  (locked at `4.1.4`, previously `2.9.2`) to remediate Dependabot alerts
+  [#42](https://github.com/jeffshurtliff/pydplus/security/dependabot/42)–[#45](https://github.com/jeffshurtliff/pydplus/security/dependabot/45):
+  two high-severity issues, a polynomial-time denial of service in the descendant combinator (CVE-2026-126190) and
+  an exponential ReDoS in selector compilation (CVE-2026-126191), and two moderate-severity issues, quadratic-time
+  matching of the general sibling combinator inside `:has()` (CVE-2026-126192) and uncontrolled recursion in the CSS
+  parser via nested pseudo-class selectors (CVE-2026-126193). `soupsieve` is pulled in transitively by
+  `beautifulsoup4` (via the Sphinx docs theme) and is not a runtime dependency.
 - Refreshed locked transitive dependencies in `poetry.lock` so that prebuilt Python 3.15 wheels are available:
   `cffi` `2.1.1`, `charset-normalizer` `3.5.2`, `coverage` `7.17.2`, and `MarkupSafe` `3.0.4`
   ([#11](https://github.com/jeffshurtliff/pydplus/issues/11)).
