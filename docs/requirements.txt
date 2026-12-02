@@ -1,6 +1,7 @@
 # Documentation build dependencies (for Read the Docs)
 Sphinx>=7.4.7,<8
 Pygments>=2.20.0                # Explicit pin to avoid CVE-2026-4539
+soupsieve>=4.0.0                # Explicit pin to avoid GHSA-mmhr-3c5m-f64f and related advisories
 pydata-sphinx-theme>=0.15.4
 myst-parser>=3.0.1
 sphinx-favicon>=1.0.1
