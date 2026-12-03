@@ -13,11 +13,29 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 (unreleased-added)=
 ### Added
 
+No unreleased additions at this time.
+
+(unreleased-changed)=
+### Changed
+
+No unreleased changes at this time.
+
+---
+(relnotes-2.1.1)=
+## [2.1.1] - 2026-12-03
+
+This patch release raises the minimum `certifi` version to remove compromised root CAs, remediates security
+advisories in development dependencies, and adds full support for Python 3.15. There are no public API or behavior
+changes.
+
+(relnotes-2.1.1-added)=
+### Added
+
 - Added full support for Python 3.15: the `3.15` trove classifier and a widened `requires-python` range
   (`>=3.12,<3.16`) in `pyproject.toml`, a `3.15` runner in the CI test matrix, and updated documentation
   ([#11](https://github.com/jeffshurtliff/pydplus/issues/11)).
 
-(unreleased-changed)=
+(relnotes-2.1.1-changed)=
 ### Changed
 
 - Updated the minimum `certifi` version to `2026.10.18` (locked at `2026.10.23`) in `pyproject.toml` and
@@ -208,7 +226,8 @@ features and functionality.
 
 
 <!-- The reference definitions are listed below -->
-[Unreleased]: https://github.com/jeffshurtliff/pydplus/compare/2.1.0...HEAD
+[Unreleased]: https://github.com/jeffshurtliff/pydplus/compare/2.1.1...HEAD
+[2.1.1]: https://github.com/jeffshurtliff/pydplus/compare/2.1.0...2.1.1
 [2.1.0]: https://github.com/jeffshurtliff/pydplus/compare/2.0.1...2.1.0
 [2.0.1]: https://github.com/jeffshurtliff/pydplus/compare/2.0.0...2.0.1
 [2.0.0]: https://github.com/jeffshurtliff/pydplus/compare/1.0.1...2.0.0
